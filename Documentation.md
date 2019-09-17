@@ -1,3 +1,12 @@
+Shortcut Keys
+---
+
+Keys | Action
+-|-
+**F8** | Possess or eject player
+**Shift + F1** | Show or hide mouse cursor
+**End** | Snap to floor
+
 Reference
 ---
 
