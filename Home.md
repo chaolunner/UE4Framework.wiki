@@ -1,3 +1,5 @@
 Welcome to the UE4Framework wiki!
 
-- [Documentation](https://github.com/chaolunner/UE4Framework/wiki/Documentation)
+- [Beginner](https://github.com/chaolunner/UE4Framework/wiki/Beginner)
+
+- [Animator](https://github.com/chaolunner/UE4Framework/wiki/Animator)
