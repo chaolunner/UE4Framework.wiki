@@ -19,6 +19,13 @@ In order to delete a C++ class from your project follow the steps below:
 
 If an error pops up telling you to rebuild the project when launching the UE4 Editor click “Yes”.
 
+How to do a correct move or rename operation
+---
+
+You need to know something about [Redirectors](https://docs.unrealengine.com/en-US/Engine/Basics/Redirectors/index.html).
+
+In short, after you did the move or rename, right click on the **Content** browser and click **Fix Up Redirectors in Folder**.
+
 Shortcut Keys
 ---
 
@@ -43,6 +50,8 @@ Reference
 - [Setting Up Visual Studio for Unreal Engine](https://docs.unrealengine.com/en-US/Programming/Development/VisualStudioSetup/index.html)
 
 - [Introduction to C++ Programming in UE4](https://docs.unrealengine.com/en-US/Programming/Introduction/index.html)
+
+- [Redirectors](https://docs.unrealengine.com/en-US/Engine/Basics/Redirectors/index.html)
 
 - [UMG UI Designer Quick Start Guide](https://docs.unrealengine.com/en-US/Engine/UMG/QuickStart/index.html)
 
