@@ -18,6 +18,10 @@ Try turning off **Motion Blur** under the Camera Settings. Check off the box nex
 
 Camera -> PostProcess -> RenderingFeatures -> Motion Blur -> Amount = 0.0
 
+or your scene used PostProcessVolume, you also can do like following
+
+PostProcessVolume -> RenderingFeatures -> Motion Blur -> Amount = 0.0
+
 If your project doesn't need to be Motion Blur at all, you also can do like following
 
 ProjectSettings -> Rendering -> Default Settings -> Motion Blur = False
