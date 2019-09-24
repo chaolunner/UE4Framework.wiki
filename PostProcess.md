@@ -11,6 +11,15 @@ We need to set the material domain to **Post Process**.
 
 The material instance must be added to the Materials list of the **Post Process Volume**, we can enable the **Infinite Extend** check if we want to apply the effect to the entire world, regardless of the volume bounds.
 
+Motion Blur
+---
+
+How to disable motion blur |
+-|
+Camera -> PostProcess -> RenderingFeatures -> Motion Blur -> Amount = 0.0 |
+PostProcessVolume -> RenderingFeatures -> Motion Blur -> Amount = 0.0 |
+ProjectSettings -> Rendering -> Default Settings -> Motion Blur = False |
+
 Reference
 ---
 
