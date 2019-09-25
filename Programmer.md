@@ -1,6 +1,8 @@
 Reference
 ---
 
+- [Logs, Printing Messages To Yourself During Runtime](https://wiki.unrealengine.com/Logs,_Printing_Messages_To_Yourself_During_Runtime#Log_an_Int)
+
 - [Simple Global Event System](https://wiki.unrealengine.com/Simple_Global_Event_System)
 
 - [Global Data Access, Data Storage Class Accessible From Any CPP or BP Class During Runtime](https://wiki.unrealengine.com/index.php?title=Global_Data_Access,_Data_Storage_Class_Accessible_From_Any_CPP_or_BP_Class_During_Runtime)
