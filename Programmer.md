@@ -7,6 +7,12 @@ Using Animation instead of Timeline in UMG
 
 - *(Is better set **Category** to Animations).
 
+- Add a new Animation with two Tracks
+
+  - Add a Properties Track to record you created Variable.
+
+  - Add a **Repeater** Event Track and Bind a Function to this Track, then you can get you created Variable in this Function.
+
 Garbage Collection
 ---
 
