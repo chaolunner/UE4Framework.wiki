@@ -1,3 +1,12 @@
+Using Animation instead of Timeline in UMG
+---
+
+- Add a custom **Variable**.
+
+- Enable **Expose to Cinematics** at the **Details**.
+
+- *(Is better set **Category** to Animations).
+
 Garbage Collection
 ---
 
