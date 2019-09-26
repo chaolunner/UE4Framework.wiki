@@ -1,7 +1,16 @@
+Garbage Collection
+---
+
+**UE4 Garbage Collection only counts references to UObjects that are UPROPERTY()**
+
+For more details, please see [Garbage Collection & Dynamic Memory Allocation](https://wiki.unrealengine.com/Garbage_Collection_%26_Dynamic_Memory_Allocation#.H).
+
 Reference
 ---
 
 - [Logs, Printing Messages To Yourself During Runtime](https://wiki.unrealengine.com/Logs,_Printing_Messages_To_Yourself_During_Runtime#Log_an_Int)
+
+- [Garbage Collection & Dynamic Memory Allocation](https://wiki.unrealengine.com/Garbage_Collection_%26_Dynamic_Memory_Allocation#.H)
 
 - [Simple Global Event System](https://wiki.unrealengine.com/Simple_Global_Event_System)
 
