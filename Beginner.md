@@ -51,8 +51,6 @@ Reference
 
 - [Introduction to C++ Programming in UE4](https://docs.unrealengine.com/en-US/Programming/Introduction/index.html)
 
-- [Redirectors](https://docs.unrealengine.com/en-US/Engine/Basics/Redirectors/index.html)
-
 - [UMG UI Designer Quick Start Guide](https://docs.unrealengine.com/en-US/Engine/UMG/QuickStart/index.html)
 
 - [Creating 3D Widget Interaction](https://docs.unrealengine.com/en-US/Engine/UMG/HowTo/InWorldWidgetInteraction/index.html)
