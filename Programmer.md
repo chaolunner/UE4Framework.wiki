@@ -27,6 +27,10 @@ Data
 
 - [Data Table](https://docs.unrealengine.com/en-US/BlueprintAPI/DataTable/index.html)
 
+- [JSON Query](https://github.com/Stefander/JSONQuery)
+
+- [Saving Your Game](https://docs.unrealengine.com/en-US/Gameplay/SaveGame/index.html)
+
 Reference
 ---
 
