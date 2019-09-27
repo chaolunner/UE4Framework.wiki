@@ -1,7 +1,7 @@
 Using Animation instead of Timeline in UMG
 ---
 
-**<div class="text-red"> Usually, you don't have to! </div>**
+**Usually, you don't have to!**
 
 If you want to use Timeline, you can move this part of the Nodes to the **Actor** that can get the **Widget Component Object Reference**, and get the **Variables** on the Widget by following methods: 
 
