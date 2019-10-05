@@ -1,3 +1,8 @@
+Xcode Settings
+---
+
+- Regenerate Xcode project files by right-clicking on your project's .uproject file, then under Services select **Generate Xcode Project**.
+
 Using Animation instead of Timeline in UMG
 ---
 
