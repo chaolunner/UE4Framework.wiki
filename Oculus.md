@@ -14,3 +14,10 @@
 - Set Android SDK.
 
   [[https://github.com/chaolunner/UE4Framework/wiki/images/android_sdk.png]]
+
+Oculus Quest Build Failed Solution
+---
+
+Error | Fixed
+-|-
+<br>ERROR: System.ArgumentException: Attempt to construct staged filesystem reference from absolute path (...). Staged paths are always relative to the staging root.</br> <br>[[https://github.com/chaolunner/UE4Framework/wiki/images/quest_build_error1.png]]</br> | <br>Delete related folders in the UE4Game folder</br> <br>[[https://github.com/chaolunner/UE4Framework/wiki/images/quest_build_fixed1.png]]</br>
