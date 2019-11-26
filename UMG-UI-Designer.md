@@ -1,4 +1,4 @@
-3D Widget UI Infront of Everything Depth Render
+3D Widget Infront of Everything Depth Render
 ---
 
 Here are two ways to do this: 
@@ -45,3 +45,16 @@ Here are two ways to do this:
 - Create Widget Blueprint and Open
   - Add a Image widget
   - Set you created Material to Image -> Appearance -> Brush -> Image
+
+Interact with 3D Widget
+---
+
+- Add a **WidgetInteraction** Component
+  
+  [[https://github.com/chaolunner/UE4Framework/wiki/images/widget_interaction.png]]
+
+- Refer to how to respond to mouse press or VR controller press
+  
+  [[https://github.com/chaolunner/UE4Framework/wiki/images/widget_interaction_response_mouse_press.png]]
+
+  [[https://github.com/chaolunner/UE4Framework/wiki/images/widget_interaction_response_vr_controller_press.png]]
