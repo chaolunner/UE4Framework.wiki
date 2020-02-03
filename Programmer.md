@@ -26,12 +26,14 @@ If you still want to do this, you can refer to the following methods:
 
   - Add a **Repeater** Event Track and Bind a Function to this Track, then you can get you created Variable in this Function.
 
-Garbage Collection
+[Unreal Property System (Reflection)](https://www.unrealengine.com/zh-CN/blog/unreal-property-system-reflection)
 ---
 
-**UE4 Garbage Collection only counts references to UObjects that are UPROPERTY()**
+- Garbage Collection
 
-For more details, please see [Garbage Collection & Dynamic Memory Allocation](https://wiki.unrealengine.com/Garbage_Collection_%26_Dynamic_Memory_Allocation#.H).
+  **UE4 Garbage Collection only counts references to UObjects that are UPROPERTY()**
+
+  For more details, please see [Garbage Collection & Dynamic Memory Allocation](https://wiki.unrealengine.com/Garbage_Collection_%26_Dynamic_Memory_Allocation#.H).
 
 Data
 ---
